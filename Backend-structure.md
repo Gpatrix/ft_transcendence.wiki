@@ -1,10 +1,10 @@
 ```mermaid
 graph TD;
-    Nginx-->api_gateway;
     Nginx-->frontend;
-    api_gateway-->auth-service;
-    auth-service-->auth-db;
-    api_gateway-->chat-service;
-    api_gateway-->game-service;
+    Nginx-->auth-service;
+    auth-service-->user-db;
+    Nginx-->chat-service;
+    chat-service-->chat-db;
+    Nginx-->game-service;
     game-service-->game-db;
 ```
