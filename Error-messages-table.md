@@ -4,7 +4,7 @@ The backend will return an id, which would correspond to a specific error / retu
 Code | Error
 ---  | ---  
 0500 | Generic internal server error
-0400 | Missing argument
+0400 | Bad Request
 0413 | Argument is too long
 0403 | User not logged in
 
