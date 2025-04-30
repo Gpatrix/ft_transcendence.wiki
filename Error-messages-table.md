@@ -1,7 +1,9 @@
 As we have to translate the error messages, we need to define a "table".
 The backend will return an id, which would correspond to a specific error / return message in a given context.
 
-
+# 0000 : General
+| Code |     Context    |   Error
+| 0000  |   *          |   Generic internal server error
 # 1000: Auth
 | Code |     Context    |   Error  
 | ---  |   ---          |   ---    
