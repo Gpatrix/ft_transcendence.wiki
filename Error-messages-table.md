@@ -34,6 +34,6 @@ Code | Context | Error
 | ---  |   ---          |   ---    
 | 2001 | isBlockedBy    |   target do not exist
 | 2002 | isBlockedBy    |   by do not exist
-| 2003 | BlockUser      |   User is yourself
-| 2004 | BlockUser      |   User doesn't exists
-| 2005 | BlockUser      |   User is admin
+| 2010 | BlockUser      |   User is yourself
+| 2011 | BlockUser      |   User doesn't exists
+| 2012 | BlockUser      |   User is admin
