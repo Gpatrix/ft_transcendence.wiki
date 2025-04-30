@@ -66,3 +66,4 @@ Code | Error
 | --   | --
 | 3001 | target blocked you
 | 3002 | target is you
+| 3003 | target do not exist
