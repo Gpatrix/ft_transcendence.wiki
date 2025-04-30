@@ -1,19 +1,15 @@
 The backend will return an id, which would correspond to a specific error / return message in a given context.
 
 # 0000 : General
-| Code | Error
-| ---  | ---  
-| 0500 | Generic internal server error
-| 0400 | Missing argument
-| 0413 | Argument is too long
+Code | Error
+---  | ---  
+0500 | Generic internal server error
+0400 | Missing argument
+0413 | Argument is too long
+0403 | User not logged in
+
 
 # 0001 : Auth
-
-## General
-
-Code | Error
---   | --
-1019 | User not logged in
 
 ## Register
 
