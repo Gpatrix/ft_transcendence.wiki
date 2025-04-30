@@ -62,8 +62,13 @@ Code | Error
 # 3000: Chat
 
 ## msg 
-| Code | Error
-| --   | --
-| 3001 | target blocked you
-| 3002 | target is you
-| 3003 | target do not exist
+Code | Error
+--   | --
+3001 | target blocked you
+3002 | target is you
+3003 | target do not exist
+
+## refresh
+Code | Error
+--   | --
+3010 | too many msg requested
