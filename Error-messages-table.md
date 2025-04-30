@@ -34,6 +34,11 @@ Code | Context | Error
 | ---  |   ---          |   ---    
 | 2001 | isBlockedBy    |   target do not exist
 | 2002 | isBlockedBy    |   by do not exist
-| 2010 | BlockUser      |   User is yourself
-| 2011 | BlockUser      |   User doesn't exists
-| 2012 | BlockUser      |   User is admin
+| 2011 | BlockUser      |   User is yourself
+| 2012 | BlockUser      |   User doesn't exists
+| 2013 | BlockUser      |   User is admin
+
+# 3000: Chat
+| Code |     Context    |   Error  
+| ---  |   ---          |   ---    
+| 3001 | msg            |   target blocked you
