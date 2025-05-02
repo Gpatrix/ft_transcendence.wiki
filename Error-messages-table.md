@@ -7,6 +7,7 @@ Code | Error
 0400 | Bad Request
 0413 | Argument is too long
 0403 | User not logged in
+0404 | Not found
 
 
 # 0001 : Auth
