@@ -61,11 +61,13 @@ Code | Error
 2012 | User doesn't exists
 2013 | User is admin
 
-## getUserFriends
+## sendFriendRequest
 
 Code | Error
----  | ---    
-
+---  | ---
+2011 | User is yourself
+2012 | User doesn't exists
+2013 | A friend request was already send
 
 # 3000: Chat
 
