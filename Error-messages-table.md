@@ -24,7 +24,7 @@ Code | Error
 1007 | Please specify an email
 1008 | Please specify a name
 1009 | Please specify a password
-
+1010 | Your passwords doesn't match
 
 ## Login
 
