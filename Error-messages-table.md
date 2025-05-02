@@ -59,6 +59,12 @@ Code | Error
 2012 | User doesn't exists
 2013 | User is admin
 
+## getUserFriends
+
+Code | Error
+---  | ---    
+
+
 # 3000: Chat
 
 ## msg 
