@@ -9,6 +9,7 @@ Code | Error
 0404 | Not found
 0413 | Argument is too long
 0500 | Generic internal server error
+0503 | Service Unavailable
 
 # 0001 : Auth
 
