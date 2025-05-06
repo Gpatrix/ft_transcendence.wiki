@@ -10,6 +10,11 @@ Code | Error
 0413 | Argument is too long
 0500 | Generic internal server error
 0503 | Service Unavailable
+4001 | Server Error (WebSocket)
+4002 | Game not found (WebSocket)
+4003 | Unauthorized (WebSocket)
+
+
 
 # 0001 : Auth
 
@@ -83,10 +88,14 @@ Code | Error
 --   | --
 3010 | too many msg requested
 
-# 4000: Game
+# 5000: Game
 
 ## connect to game (WebSocket)
 Code | Error
 --   | --
-4001 | game not found
+5001 | game not found
 
+## matchmaking (WebSocket)
+Code | Error
+--   | --
+5002 | game not found
