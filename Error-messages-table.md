@@ -82,3 +82,11 @@ Code | Error
 Code | Error
 --   | --
 3010 | too many msg requested
+
+# 4000: Game
+
+## connect to game (WebSocket)
+Code | Error
+--   | --
+4001 | game not found
+
