@@ -93,9 +93,7 @@ Code | Error
 ## connect to game (WebSocket)
 Code | Error
 --   | --
-5001 | game not found
 
 ## matchmaking (WebSocket)
 Code | Error
 --   | --
-5002 | game not found
