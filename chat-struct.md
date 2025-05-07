@@ -42,10 +42,6 @@ ex:
 }
 ```
 
-
-
-
-
 ## get history of direct message
 action: refresh
 
@@ -75,3 +71,33 @@ skip: number of msg to skip
 }
 ```
 ## data from refresh
+array of msg
+
+ex:
+
+for:
+```
+{
+    "action": "refresh",
+    "targetid": "2",
+    "take": 2,
+    "skip": 0
+}
+```
+result:
+```
+[
+    {
+        "channelId": 1,
+        "senderId": 2,
+        "content": "hi",
+        "sentAt": "2025-05-07T10:32:29.566Z"
+    },
+    {
+        "channelId": 1,
+        "senderId": 2,
+        "content": "hi",
+        "sentAt": "2025-05-07T10:32:29.470Z"
+    }
+]
+```
