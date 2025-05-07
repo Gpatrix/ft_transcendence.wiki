@@ -1,1 +1,64 @@
-TODO
+# basic struct
+```
+interface payloadstruct
+{
+   action: string;
+   targetId: number;
+   skip?: number;
+   take?: number;
+   msg?: string;
+}
+```
+
+# direct message
+action: msg
+
+targetId: user to contact
+
+msg: msg to send
+
+ex:
+```
+{
+    "action": "msg",
+    "targetId": "345",
+    "msg": "hi"
+}
+```
+
+# msg to game chat
+action: game_msg
+
+targetId: id of the channel
+
+msg: msg to send
+
+ex:
+```
+{
+    "action": "game_msg",
+    "targetId": "345",
+    "msg": "hi"
+}
+```
+
+
+
+
+
+# get history of direct message
+action: refresh
+
+targetId: id of targeted user
+
+take: number of msg to retrive, max: 20 min: 1
+
+skip: number of msg to skip 
+```
+{
+    "action": "refresh",
+    "targetid": "345",
+    "take": 5,
+    "skip": 0
+}
+```
