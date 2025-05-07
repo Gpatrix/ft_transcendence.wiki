@@ -10,7 +10,7 @@ interface payloadstruct
 }
 ```
 
-# direct message
+## direct message
 action: msg
 
 targetId: user to contact
@@ -26,7 +26,7 @@ ex:
 }
 ```
 
-# msg to game chat
+## msg to game chat
 action: game_msg
 
 targetId: id of the channel
@@ -46,7 +46,7 @@ ex:
 
 
 
-# get history of direct message
+## get history of direct message
 action: refresh
 
 targetId: id of targeted user
@@ -62,3 +62,16 @@ skip: number of msg to skip
     "skip": 0
 }
 ```
+
+# reseve data
+## message from direct and game chat
+```
+{
+    "channelId": 1,
+    "senderId": 2,
+    "content": "hi",
+    "sentAt": "2025-05-07T10:06:20.938Z",
+    "isGame": false
+}
+```
+## data from refresh
