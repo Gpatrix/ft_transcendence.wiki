@@ -10,11 +10,11 @@ Code | Error
 0413 | Argument is too long
 0500 | Generic internal server error
 0503 | Service Unavailable
-4001 | Server Error (WebSocket)
-4002 | Game not found (WebSocket)
-4003 | Unauthorized (WebSocket)
-
-
+4001 | Unauthorized (WebSocket)
+4002 | Not found (WebSocket)
+4003 | Forbidden (WebSocket)
+4003 | Conflict (WebSocket)
+4500 | Internal server error (WebSocket)
 
 # 0001 : Auth
 
@@ -97,3 +97,8 @@ Code | Error
 ## matchmaking (WebSocket)
 Code | Error
 --   | --
+
+## lobby (Websocket)
+Code | Error
+--   | --
+5001 | Already joined this lobby (WebSocket)
