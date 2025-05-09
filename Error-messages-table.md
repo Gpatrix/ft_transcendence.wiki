@@ -102,6 +102,10 @@ Code | Error
 Code | Error
 --   | --
 5001 | Already joined this lobby
-2002 | This lobby is already full 
+5002 | This lobby is already full 
 5003 | Cannot create game/tournament with odd number of players
-5004 | Cannot launch without required number of players
+
+## lobby
+Code | Error
+--   | --
+5104 | Cannot launch without required number of players
