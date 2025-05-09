@@ -111,5 +111,4 @@ Code | Error
 5004 | Cannot launch without required number of players
 5005 | Lobby name 1 < lenght < 20
 5006 | Lobby player count need to be pair
-5007 | Lobby player count need to be pair
-5008 | Lobby player count 4 < number < 32
+5007 | Lobby player count 4 < number < 32
