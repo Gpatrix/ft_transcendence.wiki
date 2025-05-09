@@ -101,4 +101,7 @@ Code | Error
 ## lobby (Websocket)
 Code | Error
 --   | --
-5001 | Already joined this lobby (WebSocket)
+5001 | Already joined this lobby
+2002 | This lobby is already full 
+5003 | Cannot create game/tournament with odd number of players
+5004 | Cannot launch without required number of players
