@@ -31,6 +31,7 @@ Code | Error
 1008 | Please specify a name
 1009 | Please specify a password
 1010 | Your passwords doesn't match
+1011 | Bio too long
 
 ## Login
 
