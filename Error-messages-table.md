@@ -92,31 +92,28 @@ Code | Error
 
 # 5000: Game
 
-## connect to game (WebSocket)
+## lobby (private game)
 Code | Error
 --   | --
-
-## matchmaking (WebSocket)
-Code | Error
---   | --
-
-## lobby (Websocket)
-Code | Error
---   | --
-5001 | Already joined this lobby
 5002 | This lobby is already full 
 5003 | Cannot create game/tournament with odd number of players
 
 ## launch lobby's game
 Code | Error
 --   | --
-5004 | Cannot launch without required number of players
-5005 | Lobby name 1 < lenght < 20
-5006 | Lobby player count need to be pair
-5007 | Lobby player count 4 < number < 32
+4004 | Cannot launch without required number of players
+4005 | Lobby name 1 < lenght < 20
+4006 | Lobby player count need to be pair
+4007 | Lobby player count 4 < number < 32
+
+# Websockets: 4000 - 4999
+
+
 
 ## connect to lobby
 Code | Error
 --   | --
-5008 | Not existing lobby
-5009 | This game is private
+4001 | not logged in
+4004 | Not existing lobby
+4003 | This game is private
+4009 | Already joined this lobby
