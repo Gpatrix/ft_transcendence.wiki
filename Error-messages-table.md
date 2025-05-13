@@ -81,8 +81,9 @@ Code | Error
 Code | Error
 --   | --
 3001 | target blocked you
-3002 | target is you
-3003 | target do not exist
+3002 | you blocked target
+3003 | target is you
+3004 | target do not exist
 
 ## refresh
 Code | Error
