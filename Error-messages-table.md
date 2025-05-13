@@ -119,9 +119,3 @@ Code | Error
 --   | --
 5008 | Not existing lobby
 5009 | This game is private
-
-## invite to lobby
-Code | Error
---   | --
-5010 | Not existing lobby
-5011 | Not existing user
