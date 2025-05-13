@@ -57,7 +57,6 @@ Code | Error
 Code | Error
 --   | --
 2001 | target do not exist
-2002 | by do not exist
 
 ## BlockUser
 
