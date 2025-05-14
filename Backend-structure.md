@@ -4,6 +4,7 @@ graph TD;
     Nginx-->auth-service;
     Nginx-->user-service;
     Nginx-->upload-service;
+    upload-service-->upload-volume;
     user-service-->user-db;
     Nginx-->chat-service;
     chat-service-->chat-db;
