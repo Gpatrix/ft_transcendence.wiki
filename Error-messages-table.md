@@ -98,6 +98,9 @@ Code | Error
 5002 | This lobby is already full 
 5003 | Cannot create game/tournament with odd number of players
 
+
+
+
 ## launch lobby's game
 Code | Error
 --   | --
@@ -108,8 +111,6 @@ Code | Error
 
 # Websockets: 4000 - 4999
 
-
-
 ## connect to lobby
 Code | Error
 --   | --
@@ -117,3 +118,10 @@ Code | Error
 4004 | Not existing lobby
 4003 | This game is private
 4009 | Already joined this lobby
+
+## tournament
+Code | Error
+--   | --
+5010 | tournament not found
+5011 | game in tournament not found
+5012 | player not in game
