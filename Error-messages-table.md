@@ -109,6 +109,14 @@ Code | Error
 4006 | Lobby player count need to be pair
 4007 | Lobby player count 4 < number < 32
 
+# 6000: Upload
+
+## lobby (private game)
+Code | Error
+--   | --
+6001 | File format forbidden
+6002 | File missing
+
 # Websockets: 4000 - 4999
 
 ## connect to lobby
