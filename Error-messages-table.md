@@ -131,6 +131,6 @@ Code | Error
 ## tournament
 Code | Error
 --   | --
-5010 | tournament not found
-5011 | game in tournament not found
-5012 | player not in game
+4510 | tournament not found
+4511 | game in tournament not found
+4512 | player not in game
