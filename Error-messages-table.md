@@ -84,6 +84,7 @@ Code | Error
 3002 | you blocked target
 3003 | target is you
 3004 | target do not exist
+3005 | msg too long (length > 200)
 
 ## refresh
 Code | Error
