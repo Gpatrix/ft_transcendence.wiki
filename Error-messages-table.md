@@ -75,6 +75,12 @@ Code | Error
 2012 | User doesn't exists
 2013 | A friend request was already send
 
+## editUser
+
+Code | Error
+---  | ---
+2017 | User is a google account
+
 # 3000: Chat
 
 ## msg 
