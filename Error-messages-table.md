@@ -81,6 +81,11 @@ Code | Error
 ---  | ---
 2017 | User is a google account
 
+## /api/user/:name
+Code | Error
+---  | ---    
+2021 | user not found
+
 # 3000: Chat
 
 ## msg 
